@@ -121,27 +121,16 @@ export default function LandingPage() {
         id="topo"
         className="relative flex min-h-[88vh] items-center overflow-hidden bg-[#1f130b] pt-24 text-white"
       >
-        {/* Vídeo em loop de instrutor profissional ensinando aluno a dirigir */}
+        {/* Vídeo local leve otimizado para mobile (1,07 MB • faststart) */}
         <video
           autoPlay
           muted
           loop
           playsInline
-          preload="auto"
+          preload="metadata"
           className="absolute inset-0 h-full w-full object-cover"
         >
-          <source
-            src="https://cdn.coverr.co/videos/user-ai-generation-vppv7DLxvgdK/1080p.mp4"
-            type="video/mp4"
-          />
-          <source
-            src="https://cdn.coverr.co/videos/user-ai-generation-vppv7DLxvgdK/720p.mp4"
-            type="video/mp4"
-          />
-          <source
-            src="https://cdn.coverr.co/videos/user-ai-generation-qMK3Z2p23VxA/720p.mp4"
-            type="video/mp4"
-          />
+          <source src="/videos/dirigindo-mobile.mp4" type="video/mp4" />
         </video>
 
         {/* Overlay quente escuro para leitura nítida mantendo o vídeo visível */}
