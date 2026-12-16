@@ -120,7 +120,7 @@ export default function AlunosPage() {
                   </div>
                   <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-subtle">
                     <div
-                      className="h-full rounded-full bg-gradient-to-r from-blue-600 to-amber-500 transition-all"
+                      className="h-full rounded-full bg-gradient-to-r from-[#b01a19] to-[#e9d721] transition-all"
                       style={{ width: `${Math.min(100, practicalPct)}%` }}
                     />
                   </div>

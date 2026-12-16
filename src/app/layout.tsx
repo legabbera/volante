@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   title: 'Auto Escola Volante | CNH Inteligente & Gestão de CFC',
   description:
     'Sua CNH sem burocracia com agendamento inteligente via WhatsApp IA, frota moderna e controle completo de aulas práticas, etapas Detran, preços e estoque.',
+  icons: {
+    icon: '/favicon.png',
+    apple: '/favicon.png',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

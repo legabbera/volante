@@ -175,7 +175,7 @@ export default function DashboardPage() {
                 <Bar
                   dataKey="faturamento"
                   name="Faturamento (R$)"
-                  fill="#1d4ed8"
+                  fill="#b01a19"
                   radius={[8, 8, 0, 0]}
                 />
               </BarChart>

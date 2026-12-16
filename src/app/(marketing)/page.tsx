@@ -57,7 +57,7 @@ export default function LandingPage() {
         className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
           scrolled
             ? 'border-b border-subtle bg-surface/90 shadow-md backdrop-blur-md'
-            : 'border-b border-white/10 bg-[#09111e]/30 backdrop-blur-sm'
+            : 'border-b border-white/10 bg-[#1f130b]/45 backdrop-blur-sm'
         }`}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
@@ -119,9 +119,9 @@ export default function LandingPage() {
       {/* 1. HERO SECTION COM VÍDEO DE ALGUÉM ENSINANDO A DIRIGIR */}
       <section
         id="topo"
-        className="relative flex min-h-[88vh] items-center overflow-hidden bg-[#09111e] pt-24 text-white"
+        className="relative flex min-h-[88vh] items-center overflow-hidden bg-[#1f130b] pt-24 text-white"
       >
-        {/* Vídeo em loop de instrução de direção dentro do veículo */}
+        {/* Vídeo em loop de instrutor profissional ensinando aluno a dirigir */}
         <video
           autoPlay
           muted
@@ -131,28 +131,32 @@ export default function LandingPage() {
           className="absolute inset-0 h-full w-full object-cover"
         >
           <source
-            src="https://videos.pexels.com/video-files/6157638/6157638-uhd_2560_1440_25fps.mp4"
+            src="https://cdn.coverr.co/videos/user-ai-generation-vppv7DLxvgdK/1080p.mp4"
             type="video/mp4"
           />
           <source
-            src="https://videos.pexels.com/video-files/4606792/4606792-hd_1920_1080_30fps.mp4"
+            src="https://cdn.coverr.co/videos/user-ai-generation-vppv7DLxvgdK/720p.mp4"
+            type="video/mp4"
+          />
+          <source
+            src="https://cdn.coverr.co/videos/user-ai-generation-qMK3Z2p23VxA/720p.mp4"
             type="video/mp4"
           />
         </video>
 
-        {/* Overlay suave para leitura nítida mantendo o vídeo visível */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#09111e]/60 via-[#09111e]/40 to-[#09111e]/80" />
+        {/* Overlay quente escuro para leitura nítida mantendo o vídeo visível */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[#1f130b]/75 via-[#1f130b]/45 to-[#1f130b]/85" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:py-28">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-bold text-amber-300 backdrop-blur-md">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#e9d721]/30 bg-[#1f130b]/60 px-4 py-1.5 text-xs font-bold text-[#e9d721] backdrop-blur-md">
               <Bot className="h-4 w-4" />
               94% de Aprovação de Primeira &bull; Agendamento Inteligente
             </div>
 
             <h1 className="mt-6 font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-white drop-shadow sm:text-5xl lg:text-6xl">
               Conquiste sua CNH com confiança desde a{' '}
-              <span className="text-amber-400">primeira aula ao volante.</span>
+              <span className="text-[#e9d721]">primeira aula ao volante.</span>
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
@@ -168,7 +172,7 @@ export default function LandingPage() {
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl bg-accent-primary px-6 py-3.5 text-sm font-bold text-white shadow-xl shadow-blue-600/30 transition hover:opacity-95"
+                className="inline-flex items-center gap-2 rounded-xl bg-accent-primary px-6 py-3.5 text-sm font-bold text-white shadow-xl shadow-[#b01a19]/30 transition hover:opacity-95"
               >
                 <MessageCircle className="h-4 w-4" />
                 Simular Minha CNH no WhatsApp
@@ -230,7 +234,7 @@ export default function LandingPage() {
                   }`}
                 >
                   {pkg.popular && (
-                    <span className="absolute -top-3 right-4 rounded-full bg-amber-500 px-3 py-0.5 text-[10px] font-extrabold uppercase text-[#09111e]">
+                    <span className="absolute -top-3 right-4 rounded-full bg-[#e9d721] px-3 py-0.5 text-[10px] font-extrabold uppercase text-[#1f130b] shadow-sm border border-[#715830]/30">
                       Mais Procurado
                     </span>
                   )}
@@ -276,11 +280,11 @@ export default function LandingPage() {
       {/* 3. PASSO A PASSO DETRAN (SEÇÃO ESCURA) */}
       <section
         id="etapas"
-        className="border-y border-white/10 bg-[#0f223d] py-20 text-white dark:bg-[#060d18]"
+        className="border-y border-[#af8e38]/25 bg-[#1f130b] py-20 text-white"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="max-w-2xl">
-            <span className="text-xs font-extrabold uppercase tracking-widest text-amber-400">
+            <span className="text-xs font-extrabold uppercase tracking-widest text-[#e9d721]">
               Transparência Total
             </span>
             <h2 className="mt-1 font-display text-3xl font-extrabold">
@@ -299,7 +303,7 @@ export default function LandingPage() {
                 className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-sm"
               >
                 <div className="flex items-center justify-between">
-                  <span className="font-data text-xs font-bold text-amber-400">
+                  <span className="font-data text-xs font-bold text-[#e9d721]">
                     ETAPA 0{st.order}
                   </span>
                   <CheckCircle2 className="h-4 w-4 text-emerald-400" />
@@ -387,7 +391,7 @@ export default function LandingPage() {
                     <span className="font-data text-accent-primary">16 / 20 horas (80%)</span>
                   </div>
                   <div className="mt-2 h-2.5 w-full overflow-hidden rounded-full bg-subtle">
-                    <div className="h-full w-[80%] rounded-full bg-gradient-to-r from-blue-600 to-amber-500" />
+                    <div className="h-full w-[80%] rounded-full bg-gradient-to-r from-[#b01a19] to-[#e9d721]" />
                   </div>
                 </div>
                 <div className="rounded-xl bg-canvas p-3.5 text-xs text-text-muted">
@@ -402,7 +406,7 @@ export default function LandingPage() {
       {/* 5. RODAPÉ */}
       <footer
         id="localizacao"
-        className="border-t border-white/10 bg-[#09111e] py-12 text-white"
+        className="border-t border-[#af8e38]/25 bg-[#1f130b] py-12 text-white"
       >
         <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 md:grid-cols-3">
           <div>

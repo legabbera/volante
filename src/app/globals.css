@@ -7,23 +7,23 @@
   --font-inter: 'Inter', system-ui, sans-serif;
   --font-jetbrains-mono: 'JetBrains Mono', monospace;
 
-  --bg-canvas: #f4f7fb;
-  --bg-surface: #ffffff;
-  --bg-subtle: #dce5f0;
-  --text-primary: #0f223d;
-  --text-muted: #5c6f88;
-  --accent-primary: #1d4ed8;
-  --accent-secondary: #f59e0b;
+  --bg-canvas: #e9d721;
+  --bg-surface: #faf5d2;
+  --bg-subtle: #cbb25a;
+  --text-primary: #1f130b;
+  --text-muted: #706114;
+  --accent-primary: #b01a19;
+  --accent-secondary: #af8e38;
 }
 
 .dark {
-  --bg-canvas: #09111e;
-  --bg-surface: #101d30;
-  --bg-subtle: #1b2d47;
-  --text-primary: #f4f7fb;
-  --text-muted: #8ea3bf;
-  --accent-primary: #3b82f6;
-  --accent-secondary: #fbbf24;
+  --bg-canvas: #1f130b;
+  --bg-surface: #2a1b11;
+  --bg-subtle: #715830;
+  --text-primary: #f9f3d2;
+  --text-muted: #cbb26a;
+  --accent-primary: #c92423;
+  --accent-secondary: #e9d721;
 }
 
 html {
@@ -48,8 +48,8 @@ body {
 }
 
 .bg-road-pattern {
-  background-color: #0b1930;
+  background-color: #1f130b;
   background-image:
-    radial-gradient(at 15% 20%, rgba(37, 99, 235, 0.42) 0px, transparent 50%),
-    radial-gradient(at 85% 80%, rgba(245, 158, 11, 0.22) 0px, transparent 50%);
+    radial-gradient(at 15% 20%, rgba(176, 26, 25, 0.42) 0px, transparent 50%),
+    radial-gradient(at 85% 80%, rgba(233, 215, 33, 0.22) 0px, transparent 50%);
 }

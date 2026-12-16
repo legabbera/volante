@@ -44,7 +44,7 @@ export default function FrotaPage() {
                       veh.status === 'Disponível'
                         ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
                         : veh.status === 'Em Aula'
-                          ? 'bg-blue-500/15 text-blue-700 dark:text-blue-300'
+                          ? 'bg-[#af8e38]/20 text-[#715830] dark:text-[#e9d721]'
                           : 'bg-red-500/15 text-red-600 dark:text-red-300'
                     }`}
                   >
